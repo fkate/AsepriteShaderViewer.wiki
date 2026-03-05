@@ -8,6 +8,9 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
    fragColor = texture(iChannel0, fragCoord / iResolution.xy);
 }
 ```
+
+<br>
+
 ## 3D functionality
 When dealing with loaded OBJ files it becomes necessary to introduce perspective.<br>
 When starting the first line of the shader with a "#define USE3D" the view will switch into a orthographic orbiting camera.<br>
