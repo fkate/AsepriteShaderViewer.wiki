@@ -1,5 +1,7 @@
 # Aseprite Shader View
 
+## Navigating the extension
+
 ## Extension folder structure
 ```
 shaderView
@@ -14,3 +16,15 @@ shaderView
   ├ Image.png             image files required by companion scripts
   └ Mesh.obj              object files required by copanion scripts
 ```
+
+## Plugin config
+Found at the start of the ShaderView.lua file.
+In most cases the user has little reason to touch this but there are a few options available.
+
+| Option              | Description                                            | Default    |
+|:--------------------|:-------------------------------------------------------|:-----------|
+| portConfig          | Localhost port used by the view                        | "9000"     |
+| fileDirectoryConfig | Directory to find user content                         | "shaders"  |
+| logFileConfig       | Relative path to the generated log file                | "Log.txt"  |
+| debugConfig         | Alternative path for Shader View process for debugging | false      |
+| exportLimitConfig   | Max amount of loops export can do before stopping      | 128        |
