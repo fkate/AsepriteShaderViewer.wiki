@@ -1,6 +1,6 @@
 When writing companion scripts there a two objects provided for the user: One for local file management and one for client messages.
 
-## FileManager
+# FileManager
 
 ### FileManager.pluginPath
 Holds the global path to the location of the extension.
@@ -30,7 +30,7 @@ Opens the filePath in the file browser of the operating system.
 Convert a path to a relative path to the plugins root.
 <br><br>
 
-## Client
+# Client
 ### Client.isConnected
 Holds the current state of the websocket. Already used within the client methods.
 <br><br>
