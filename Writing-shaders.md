@@ -1,7 +1,5 @@
 Shaders use the GLSL language. Most of their inner workings are hidden from the user and only a part resembling ShaderToys setup has to be written. Shaders are dynamicly compiled and will cause a popup dialog within Aseprite to appear when encountering an error (line numbers should give a hint on what caused the error).
 
-<br>
-
 ## Template
 ```GLSL
 void mainImage(out vec4 fragColor, in vec2 fragCoord) {  
