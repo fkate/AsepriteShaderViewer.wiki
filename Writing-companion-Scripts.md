@@ -2,8 +2,7 @@ Companion scripts are .lua files that share the same name as their .glsl counter
 They are able to interface Aseprite with the Shader View via a few different entry points.
 A companion script needs to create and return an Object with a set of given functions to recieve messages from the extension.
 Lua objects can hold their own set of local variables (defined within {} and used via self.varName) that can be used to hold references over their lifetime.
-
-<br>
+<br><br>
 
 ## Template
 ```lua
