@@ -1,4 +1,6 @@
-Shaders use the GLSL language. Most of their inner workings are hidden from the user and only a part resembling ShaderToys setup has to be written.
+Shaders use the GLSL language. Most of their inner workings are hidden from the user and only a part resembling ShaderToys setup has to be written. Shaders are dynamicly compiled and will cause a popup dialog within Aseprite to appear when encountering an error (line numbers should give a hint on what caused the error).
+
+<br>
 
 ## Template
 ```GLSL
@@ -11,6 +13,7 @@ When dealing with loaded OBJ files it becomes necessary to introduce perspective
 When starting the first line of the shader with a "#define USE3D" the view will switch into a orthographic orbiting camera.<br>
 Inputs are now raycasted onto the mesh surface and shader inputs provide a few more options to deal with the 3D camera.
 
+<br>
 
 ## Inputs
 Most inputs should be familiar to regulars of ShaderToy.com.
