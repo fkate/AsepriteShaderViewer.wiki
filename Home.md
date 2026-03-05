@@ -1,5 +1,3 @@
-# Aseprite Shader View
-
 ## Navigating the extension
 <img width="331" height="295" alt="image" src="https://github.com/user-attachments/assets/88f213d7-d7fe-4904-b8ca-a69cdb2fd228" />
 <br>
