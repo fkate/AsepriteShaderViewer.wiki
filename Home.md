@@ -24,6 +24,12 @@ The dialogue is split into two sections:<br>
 * Scale: Upscale value of the sprites width and height when exporting
 * Export: Renders the current shader within the view into an image and opens it as a new sprite within Aseprite
 
+**View**
+
+* Left / Right mouse: Raycast surface and send pixel coordinates and button to the shader and companion scripts
+* Middle mouse click: (2D) Drag view (3D) Orbit camera
+* Middle mouse scroll: Zoom in and out
+
 <br>
 
 # Extension folder structure
@@ -38,7 +44,7 @@ shaderView
   ├ Filename.glsl         shader file / will be shown in the dialog
   ├ Filename.lua          companion script (needs same name as .glsl file
   ├ Image.png             image files required by companion scripts
-  └ Mesh.obj              object files required by copanion scripts
+  └ Mesh.obj              object files required by companion scripts
 ```
 
 <br>
@@ -73,3 +79,6 @@ This can happen in two cases: You don't have any sprite open inside Aseprite or 
 
 ### I encountered an error and the view is trapped in a loop of failed websocket messages?
 I tried to find all scenarios where this can happen and at worst made the plugin shut itself down. If you still encounter something like that only a restart of Aseprite will work. Please create an issue on github in this case.
+
+### Can I remove the example shaders?
+Sure just delete everything inside the user content folder. Just leave "Default.glsl" alive to have an entry point. Sharing shaders is also as easy as copying them into that directory.
