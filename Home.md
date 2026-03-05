@@ -9,7 +9,7 @@ To supplement this a basic user API and writing guide is also provided within th
 <img width="331" height="295" alt="image" src="https://github.com/user-attachments/assets/88f213d7-d7fe-4904-b8ca-a69cdb2fd228" />
 <br>
 When running the extension via File>ShaderView the user will open both the Shader View as well as a dialog to control it.<br>
-The dialogue is split into two sections:<br>
+Input for dialog and the view are as follows:<br>
 <br>
 
 **Options**
